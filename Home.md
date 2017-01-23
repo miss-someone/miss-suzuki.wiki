@@ -1,1 +1,1 @@
-* [投票期間中のインフラ構成図](/miss-someone/miss-suzuki/wiki/Network-Diagram)
+* [投票期間中のインフラ構成図](/miss-someone/miss-suzuki/wiki/インフラ構成図)
